@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme</title>
+    <style>
+
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: white;
+            color: black;
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main">
+    <button id="btn">Dark Theme</button>
+    </div>
+
+    <script>
+        const btn =document.getElementById('btn');
+        btn.addEventListener('click',function(){
+          
+            if(document.body.style.backgroundColor==="black"){
+                document.body.style.backgroundColor="white";
+                document.body.style.color="black";
+                btn.innerText="Dark Theme";
+                btn.style.color="white";
+                btn.style.backgroundColor="black";
+            }else{
+               document.body.style.backgroundColor="black";
+                document.body.style.color="white";
+                btn.innerText="Light Theme";
+                btn.style.color="black";
+                btn.style.backgroundColor="white";
+            }
+        })
+    </script>
+</body>
+</html>
